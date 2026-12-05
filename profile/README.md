@@ -5,10 +5,11 @@
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![Open-Source Docs](https://img.shields.io/badge/Docs-lancasteragentic.github.io-965700)](https://lancasteragentic.github.io/)
 
-**[Universal MCP](https://universalmcp.app)** connects **Claude, ChatGPT, Gemini, Claude Code, Cursor, VS Code, and AI agents** to **167,875 clean, deduped business software tools** over stateless remote **Streamable HTTP MCP**.
+**[Universal MCP](https://universalmcp.app)** connects **Claude, ChatGPT, Gemini, Claude Code, Cursor, VS Code, and AI agents** to **100,000+ clean, deduped business software tools** (195,884 live catalog entries) over stateless remote **Streamable HTTP MCP**.
 
 - **100% Free** for individuals and teams — unlimited software tools, shared company connections, no credit card required.
 - **Read-Only by Default & Per-Person Permissions** — granular per-user and per-area access controls with OAuth 2.1 Dynamic Discovery.
+- **Security & Privacy (Read-Only by Default, Zero Stored Records):** [https://universalmcp.app/security](https://universalmcp.app/security) · [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
 - **Zero Stored Business Records** — stateless passthrough gateway; API keys and OAuth tokens are envelope-encrypted in our vault.
 - **Flagship Repository:** [`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp) ([English](https://github.com/LancasterAgentic/universalmcp/blob/main/README.md) · [Español](https://github.com/LancasterAgentic/universalmcp/blob/main/README-es.md) · [Deutsch](https://github.com/LancasterAgentic/universalmcp/blob/main/README-de.md) · [Português](https://github.com/LancasterAgentic/universalmcp/blob/main/README-pt_BR.md) · [Français](https://github.com/LancasterAgentic/universalmcp/blob/main/README-fr.md) · [日本語](https://github.com/LancasterAgentic/universalmcp/blob/main/README-ja.md))
 - **Open-Source MIT Docs & Catalog Mirror:** [https://lancasteragentic.github.io/](https://lancasteragentic.github.io/)
@@ -18,7 +19,7 @@
 
 ---
 
-## All 22 Vertical MCP Repositories (167,875 Tools · 226 Business Sub-Category Guides)
+## All 22 Vertical MCP Repositories (100,000+ Software Tools · 226 Business Sub-Category Guides)
 
 | Vertical Repository | Tools | Sub-Category Guides | Top Niche Guide | Web Directory |
 |---|---:|---:|---|---|
