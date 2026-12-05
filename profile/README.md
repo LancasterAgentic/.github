@@ -1,5 +1,6 @@
 # Lancaster Agentic — Universal MCP
 
+[![Connect with Universal MCP](https://universalmcp.app/badge/universal-mcp.svg)](https://universalmcp.app/connect/universal-mcp)
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
@@ -10,6 +11,7 @@
 - **100% Free** for individuals and teams — unlimited software tools, shared company connections, no credit card required.
 - **Read-Only by Default & Per-Person Permissions** — granular per-user and per-area access controls with OAuth 2.1 Dynamic Discovery.
 - **Security & Privacy (Read-Only by Default, Zero Stored Records):** [https://universalmcp.app/security](https://universalmcp.app/security) · [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
+- **MCP Documentation & Client Setup Guides:** [https://universalmcp.app/docs/mcp](https://universalmcp.app/docs/mcp)
 - **Zero Stored Business Records** — stateless passthrough gateway; API keys and OAuth tokens are envelope-encrypted in our vault.
 - **Flagship Repository:** [`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp) ([English](https://github.com/LancasterAgentic/universalmcp/blob/main/README.md) · [Español](https://github.com/LancasterAgentic/universalmcp/blob/main/README-es.md) · [Deutsch](https://github.com/LancasterAgentic/universalmcp/blob/main/README-de.md) · [Português](https://github.com/LancasterAgentic/universalmcp/blob/main/README-pt_BR.md) · [Français](https://github.com/LancasterAgentic/universalmcp/blob/main/README-fr.md) · [日本語](https://github.com/LancasterAgentic/universalmcp/blob/main/README-ja.md))
 - **Open-Source MIT Docs & Catalog Mirror:** [https://lancasteragentic.github.io/](https://lancasteragentic.github.io/)
