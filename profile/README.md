@@ -65,5 +65,5 @@
 ## Legal & Contact
 
 - **Legal Entity:** **Lancaster Agentic LLC**
-- **Mailing Address:** `2021 Synergy Ln, Sarasota, FL 34240, USA`
+- **Location:** `Sarasota, FL, USA`
 - **Support:** `support@lancasteragentic.com` · [universalmcp.app](https://universalmcp.app) · [lancasteragentic.com](https://lancasteragentic.com/)
